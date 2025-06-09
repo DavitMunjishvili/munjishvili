@@ -83,7 +83,7 @@ export default function Footer() {
         <div className="mt-6 text-center text-xs text-muted-foreground/60">
           <p className="flex items-center justify-center gap-1">
             Made with <Heart size={12} className="text-primary" /> using Next.js
-            and Tailwind CSS and Kutu
+            and Tailwind CSS
           </p>
         </div>
       </div>
